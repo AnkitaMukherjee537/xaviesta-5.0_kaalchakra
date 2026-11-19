@@ -77,7 +77,7 @@ Rishabh Agarwal, 82508 43578
 #### Invitation Team
 
 Anubhab Basu, +91 84209 67511\
-Namrata Kumar Singh, +91 891 006 9249\
+Namrata Kumari Singh, +91 891 006 9249\
 Rachana Baidya, +91 94331 46246
 
 #### Write or follow
